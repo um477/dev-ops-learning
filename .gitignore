@@ -1,0 +1,13 @@
+# Terraform state and cache (can hold secrets)
+*.tfstate
+*.tfstate.*
+.terraform/
+*.tfvars
+crash.log
+
+# Keys
+*.pem
+*.key
+
+# Mac junk
+.DS_Store
