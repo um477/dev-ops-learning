@@ -1,0 +1,1 @@
+print("Hello from a Docker image built by GitHub Actions!")
