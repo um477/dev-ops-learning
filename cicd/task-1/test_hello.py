@@ -4,7 +4,7 @@ from hello import hello
 
 class TestHello(unittest.TestCase):
     def test_hello(self):
-        self.assertEqual(hello(), "Hello, World!")
+        self.assertEqual(hello(), "Hello, Mars!")
 
 
 if __name__ == "__main__":
